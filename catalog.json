@@ -137,11 +137,7 @@
     "YouTube ReVanced 21.30.216 (ARM64)",
     "https://github.com/fahd6366-source/JetStore/releases/download/v1.0.1/YouTube-ReVanced-21.30.216-arm64.apk",
     "JetDash T2.12",
-    "https://github.com/fahd6366-source/JetStore/releases/download/v1.0.1/JetDash-T2.12.apk",
-    "JetDashCam 1.1.0",
-    "https://github.com/fahd6366-source/JetStore/releases/download/v1.0.1/JetDashCam-1.1.0.apk",
-    "JetDashCam Service 1.1.1",
-    "https://github.com/fahd6366-source/JetStore/releases/download/v1.0.1/JetDashCam-Service-1.1.1.apk"
+    "https://github.com/fahd6366-source/JetStore/releases/download/v1.0.1/JetDash-T2.12.apk"
   ],
   "appMetadata": [
     {
@@ -244,24 +240,6 @@
       "category": "tools",
       "size": 172776556,
       "downloadUrl": "https://github.com/fahd6366-source/JetStore/releases/download/v1.0.1/JetDash-T2.12.apk"
-    },
-    {
-      "name": "JetDashCam 1.1.0",
-      "fileName": "JetDashCam-1.1.0.apk",
-      "packageName": "com.jetdash.cam",
-      "version": "1.1.0-camera-selection-test",
-      "category": "tools",
-      "size": 4545642,
-      "downloadUrl": "https://github.com/fahd6366-source/JetStore/releases/download/v1.0.1/JetDashCam-1.1.0.apk"
-    },
-    {
-      "name": "JetDashCam Service 1.1.1",
-      "fileName": "JetDashCam-Service-1.1.1.apk",
-      "packageName": "com.jetdash.cam.recorder",
-      "version": "1.1.1-camera-selection-test",
-      "category": "tools",
-      "size": 3473148,
-      "downloadUrl": "https://github.com/fahd6366-source/JetStore/releases/download/v1.0.1/JetDashCam-Service-1.1.1.apk"
     }
   ]
 }
