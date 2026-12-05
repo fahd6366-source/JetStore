@@ -135,7 +135,9 @@
     "Permissions 1.1.0",
     "https://github.com/fahd6366-source/JetStore/releases/download/v1.0.1/Permissions.apk",
     "YouTube ReVanced 21.30.216 (ARM64)",
-    "https://github.com/fahd6366-source/JetStore/releases/download/v1.0.1/YouTube-ReVanced-21.30.216-arm64.apk"
+    "https://github.com/fahd6366-source/JetStore/releases/download/v1.0.1/YouTube-ReVanced-21.30.216-arm64.apk",
+    "JetDash T2.12",
+    "https://github.com/fahd6366-source/JetStore/releases/download/v1.0.1/JetDash-T2.12.apk"
   ],
   "appMetadata": [
     {
@@ -229,6 +231,15 @@
       "downloadUrl": "https://github.com/fahd6366-source/JetStore/releases/download/v1.0.1/YouTube-ReVanced-21.30.216-arm64.apk",
       "minSdk": 29,
       "abi": "arm64-v8a"
+    },
+    {
+      "name": "JetDash T2.12",
+      "fileName": "JetDash-T2.12.apk",
+      "packageName": "com.jetdash.jetour.t2",
+      "version": "1.0-T2.12-OneClick-Petrol",
+      "category": "tools",
+      "size": 172776556,
+      "downloadUrl": "https://github.com/fahd6366-source/JetStore/releases/download/v1.0.1/JetDash-T2.12.apk"
     }
   ]
 }
